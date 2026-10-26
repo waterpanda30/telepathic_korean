@@ -1,9 +1,8 @@
 import React from 'react'
 import {useState} from 'react'
 
-function UserBar() {
+function UserBar({ currentLevel }) {
   const [userName, setUserName] =useState('Seoul Learner');
-  const [currentLevel, setCurrentLevel] = useState("Lower-Beginner");
   const [streaks, setStreaks] = useState(0);
   const [wordCount, setWordCount] = useState(0);
 
