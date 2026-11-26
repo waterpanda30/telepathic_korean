@@ -3,6 +3,7 @@ import {useState} from "react";
 import Navbar from './components/navbar';
 import UserBar from "./components/userBar";
 import LevelSelector from "./components/LevelSelector";
+import Hero from "./components/hero";
 
 
 function App() {
@@ -14,6 +15,7 @@ function App() {
     selectLevel={selectLevel}
     setSelectLevel={setSelectLevel}
     />
+    <Hero currentLevel={selectLevel}/>
   </div>;
 }
 
