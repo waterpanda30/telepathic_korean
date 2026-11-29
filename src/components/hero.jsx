@@ -44,19 +44,25 @@ function Hero({currentLevel}) {
 
 //    check selected level
     const isLowerBeginner = currentLevel === "Lower-Beginner";
-    const dailyContent= isLowerBeginner ? sentenceData.LowerBeginner[currentDay] : idiomData[currentLevel]?.idioms[currentDay];
+    const dailyContent= isLowerBeginner ? sentenceData.LowerBeginner : idiomData[currentLevel]?.idioms;
+
+// repetition of phrase card content
+   const totalPhrases = dailyContent?.length || 0;
+   const phraseIndex = totalPhrases > 0 ? currentDay % totalPhrases : 0;
+   const phraseContent =  dailyContent?.[phraseIndex]
 
 
     return (
-        <section className="w-full px-6 py-8">
-            <div className="relative mx-auto w-full max-w-8xl px-12 py-10 shadow-2xl flex h-[495px] items-center justify-between bg-[#302116] rounded-xl">
+        <section className="w-full px-2 py-4 sm:px-4 sm:py-6 lg:px-6 lg:py-8">
+            <div className="relative mx-auto w-full max-w-8xl px-3 py-5 shadow-2xl flex-col flex h-auto items-stretch gap-5 justify-between bg-[#302116] rounded-xl sm:gap-6 sm:px-5 sm:py-6 lg:h-[495px] lg:flex-row lg:items-center lg:justify-between lg:gap-6 lg:px-12 lg:py-10">
                 <HeroContent
                 currentLevel={currentLevel}
                 currentDay={currentDay + 1}
                 />
                 <PhraseCard 
-                content={dailyContent}
+                content={phraseContent}
                 isSentence={isLowerBeginner}
+                
                 />
             </div>
         </section>

@@ -12,15 +12,15 @@ function navbar() {
             <img src={logo} alt="Telepathic korean" className="h-20 w-auto object-contain rounded-md hover:scale-105 transition-all"></img>
         </a>
         <ul className="hidden xl:flex items-center gap-12 font semi-bold text-base">
-            <li className="px-3.5 py-2 rounded-lg text-[#DDD4C8] hover:bg-[#3a271c] hover:text-[#FFF] transition-all block cursor-pointer">HOME</li>
-            <li className="px-3.5 py-2 rounded-lg text-[#DDD4C8] hover:bg-[#3a271c] hover:text-[#FFF] transition-all block cursor-pointer">VERBS</li>
-            <li className="px-3.5 py-2 rounded-lg text-[#DDD4C8] hover:bg-[#3a271c] hover:text-[#FFF] transition-all block cursor-pointer">ADJECTIVES</li>
-            <li className="px-3.5 py-2 rounded-lg text-[#DDD4C8] hover:bg-[#3a271c] hover:text-[#FFF] transition-all block cursor-pointer">NUMBERS</li>
-            <li className="px-3.5 py-2 rounded-lg text-[#DDD4C8] hover:bg-[#3a271c] hover:text-[#FFF] transition-all block cursor-pointer">ADVERBS</li>
-            <li className="px-3.5 py-2 rounded-lg text-[#DDD4C8] hover:bg-[#3a271c] hover:text-[#FFF] transition-all block cursor-pointer">GRAMMAR</li>
-            <li className="px-3.5 py-2 rounded-lg text-[#DDD4C8] hover:bg-[#3a271c] hover:text-[#FFF] transition-all block cursor-pointer">IDIOMS</li>
-            <li className="px-3.5 py-2 rounded-lg text-[#DDD4C8] hover:bg-[#3a271c] hover:text-[#FFF] transition-all block cursor-pointer">MOCK TEST</li>
-            <li className="px-3.5 py-2 rounded-lg text-[#DDD4C8] hover:bg-[#3a271c] hover:text-[#FFF] transition-all block cursor-pointer">QUIZES</li>
+            <li className="px-3.5 py-2 rounded-lg text-xl text-[#DDD4C8] hover:bg-[#3a271c] hover:text-[#FFF] transition-all block cursor-pointer">HOME</li>
+            <li className="px-3.5 py-2 rounded-lg text-xl text-[#DDD4C8] hover:bg-[#3a271c] hover:text-[#FFF] transition-all block cursor-pointer">VERBS</li>
+            <li className="px-3.5 py-2 rounded-lg text-xl text-[#DDD4C8] hover:bg-[#3a271c] hover:text-[#FFF] transition-all block cursor-pointer">ADJECTIVES</li>
+            <li className="px-3.5 py-2 rounded-lg text-xl text-[#DDD4C8] hover:bg-[#3a271c] hover:text-[#FFF] transition-all block cursor-pointer">NUMBERS</li>
+            <li className="px-3.5 py-2 rounded-lg text-xl text-[#DDD4C8] hover:bg-[#3a271c] hover:text-[#FFF] transition-all block cursor-pointer">ADVERBS</li>
+            <li className="px-3.5 py-2 rounded-lg text-xl text-[#DDD4C8] hover:bg-[#3a271c] hover:text-[#FFF] transition-all block cursor-pointer">GRAMMAR</li>
+            <li className="px-3.5 py-2 rounded-lg text-xl text-[#DDD4C8] hover:bg-[#3a271c] hover:text-[#FFF] transition-all block cursor-pointer">IDIOMS</li>
+            <li className="px-3.5 py-2 rounded-lg text-xl text-[#DDD4C8] hover:bg-[#3a271c] hover:text-[#FFF] transition-all block cursor-pointer">MOCK TEST</li>
+            <li className="px-3.5 py-2 rounded-lg text-xl text-[#DDD4C8] hover:bg-[#3a271c] hover:text-[#FFF] transition-all block cursor-pointer">QUIZES</li>
         </ul>
 
 
