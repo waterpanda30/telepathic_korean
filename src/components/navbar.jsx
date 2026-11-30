@@ -7,7 +7,7 @@ function navbar() {
 
   
   return (
-    <header className="relative flex items-center justify-between text-[#DDD4C8] py-6 px-3 bg-[#23170F] drop-shadow-none z-50">
+    <header className="sticky top-0 z-50 flex items-center justify-between text-[#DDD4C8] py-6 px-3 bg-[#23170F] drop-shadow-none">
         <a href="#">
             <img src={logo} alt="Telepathic korean" className="h-20 w-auto object-contain rounded-md hover:scale-105 transition-all"></img>
         </a>
