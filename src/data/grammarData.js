@@ -1,5 +1,5 @@
 const grammarData = {
-    LowerBeginner : {
+    "Lower-Beginner" : {
         patterns : [
             {
                 id : 1,
@@ -19,7 +19,7 @@ const grammarData = {
             }
         ]
     },
-    Beginner : {
+    "Beginner" : {
         patterns : [
             {
                 id : 1,
@@ -38,7 +38,7 @@ const grammarData = {
         ]
     },
 
-    Intermediate : {
+    "Intermediate" : {
         patterns : [
             {
                 id : 1,
@@ -58,7 +58,7 @@ const grammarData = {
         ]
     },
 
-    Advanced : {
+    "Advanced" : {
         patterns : [
             {
                 id : 1,
