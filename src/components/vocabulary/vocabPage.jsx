@@ -12,7 +12,7 @@ import vocabularyData from '../../data/vocab';
 import VocabGrid from './vocabGrid';
 import grammarData from '../../data/grammarData';
 import idiomData from '../../data/idiomData';
-
+import VocabDrawer from './vocabDrawer';
 
 
 function VocabPage() {
@@ -46,6 +46,11 @@ function VocabPage() {
         <VocabGrid
        items={words}
        onItemClick={setSelectWord}
+       />
+
+       <VocabDrawer
+       word = {selectWord}
+       onClose ={() => setSelectWord(null)}
        />
       </div>
       
