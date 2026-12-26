@@ -1,4 +1,6 @@
 import React, { useState, useEffect, useRef} from "react";
+import { getLearningProgress } from "../../learningProgress";
+import { recordLearningActivity } from "../../learningProgress";
 
 const VocabDrawer = ({ word, onClose }) => {
   const [activeTab, setActiveTab] = useState("details");
@@ -140,6 +142,7 @@ const VocabDrawer = ({ word, onClose }) => {
       `telepathic-korean-analytics-${wordKey}`,
       JSON.stringify(updatedAnalytics)
     );
+    recordLearningActivity(wordKey);
   };
 
   // saved words

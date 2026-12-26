@@ -1,10 +1,27 @@
 import React from 'react'
-import {useState} from 'react'
+import {useState,useEffect} from 'react'
+import { getLearningProgress } from '../learningProgress';
 
 function UserBar({ currentLevel }) {
   const [userName, setUserName] =useState('Seoul Learner');
-  const [streaks, setStreaks] = useState(0);
-  const [wordCount, setWordCount] = useState(0);
+  const [progress, setProgress] = useState(()=>getLearningProgress());
+
+  useEffect (()=>{
+    const updateProgress = ()=>{
+      setProgress(getLearningProgress());
+    }
+    window.addEventListener(
+      "learning-progress-updated",
+      updateProgress
+    );
+
+    return()=>{
+      window.removeEventListener(
+        "learning-progress-updated",  
+        updateProgress
+      );
+  };
+  },[]);
 
   const initials = userName
     .split(" ")
@@ -42,14 +59,14 @@ function UserBar({ currentLevel }) {
       <div className="h-9 sm:h-10 lg:h-9 shrink-0 w-px bg-[#D9CBB8]"></div>
       <div className="flex min-w-0 flex-col gap-1">
         <p className="whitespace-nowrap text-[9px] sm:text-sm lg:text-lg text-[#61605d] cursor-pointer">Day Streak</p>
-        <h3 className="whitespace-nowrap text-[9px] sm:text-sm lg:text-lg text-[#302319] font-semibold cursor-pointer">{streaks} days</h3>
+        <h3 className="whitespace-nowrap text-[9px] sm:text-sm lg:text-lg text-[#302319] font-semibold cursor-pointer">{progress.streak} days</h3>
         </div>
 
         {/* words learned */}
       <div className="h-9 sm:h-10 lg:h-9 shrink-0 w-px bg-[#D9CBB8]"></div>
       <div className="flex min-w-0 flex-col gap-1">
         <p className="whitespace-nowrap text-[9px] sm:text-sm lg:text-lg text-[#61605d] cursor-pointer">Words Learned</p>
-        <h3 className="whitespace-nowrap text-[9px] sm:text-sm lg:text-lg text-[#302319] font-semi-bold cursor-pointer">{wordCount} words</h3>
+        <h3 className="whitespace-nowrap text-[9px] sm:text-sm lg:text-lg text-[#302319] font-semibold cursor-pointer">{progress.wordsLearned.length} words</h3>
         </div>
       </div>
 
