@@ -2,7 +2,7 @@ import React, { useState, useEffect, useRef} from "react";
 import { getLearningProgress } from "../../learningProgress";
 import { recordLearningActivity } from "../../learningProgress";
 
-const VocabDrawer = ({ word, onClose }) => {
+const VocabDrawer = ({ word, onClose,onSavedChange }) => {
   const [activeTab, setActiveTab] = useState("details");
   const [audioSpeed , setAudioSpeed] = useState(0.85);
   const [feedback , setFeedback] = useState(null);
@@ -166,7 +166,8 @@ const VocabDrawer = ({ word, onClose }) => {
       "telepathic-korean-saved-words",
       JSON.stringify(updatedWords)
     );
-    setIsSaved(!isSaved)
+    setIsSaved(!isSaved);
+    onSavedChange?.(updatedWords);
   };
 
   // speech verification

@@ -1,10 +1,13 @@
 import React from 'react'
 import {useState,useEffect} from 'react'
 import { getLearningProgress } from '../learningProgress';
+import {Bookmark} from 'lucide-react';
+import { useNavigate } from 'react-router';
 
 function UserBar({ currentLevel }) {
   const [userName, setUserName] =useState('Seoul Learner');
   const [progress, setProgress] = useState(()=>getLearningProgress());
+  const navigate = useNavigate();
 
   useEffect (()=>{
     const updateProgress = ()=>{
@@ -68,6 +71,19 @@ function UserBar({ currentLevel }) {
         <p className="whitespace-nowrap text-[9px] sm:text-sm lg:text-lg text-[#61605d] cursor-pointer">Words Learned</p>
         <h3 className="whitespace-nowrap text-[9px] sm:text-sm lg:text-lg text-[#302319] font-semibold cursor-pointer">{progress.wordsLearned.length} words</h3>
         </div>
+
+        {/* saved words */}
+      <div className="h-9 sm:h-10 lg:h-9 shrink-0 w-px bg-[#D9CBB8]"></div>
+      <div className="flex min-w-0 flex-col items-center gap-1">
+        <button
+        onClick={()=>navigate("/saved-words")} 
+        className="flex items-center justify-center w-9 h-9 sm:w-10 sm:h-10 rounded-xl text-[#3C2A1E] hover:bg-[#E8DCCB] transition-all cursor-pointer"
+        title="Saved Words">
+          <Bookmark size={22} className="sm:w-6 sm:h-6 md:w-7 md:h-7" />
+       </button>
+       <span className="whitespace-nowrap text-[9px] sm:text-sm lg:text-lg text-[#302319] font-semibold cursor-pointer">Saves</span>
+       </div>
+      
       </div>
 
       
