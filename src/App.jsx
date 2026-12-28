@@ -6,6 +6,7 @@ import UserBar from "./components/userBar";
 import LevelSelector from "./components/LevelSelector";
 import Hero from "./components/hero";
 import ExploreMore from "./components/exploreMore"; 
+import Dashboard from "./Dashboard/dashboard";
 
 
 function App() {
@@ -19,6 +20,7 @@ function App() {
     />
     <Hero currentLevel={selectLevel}/>
     <ExploreMore/>
+    <Dashboard/>
   </div>;
 }
 
