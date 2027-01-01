@@ -29,7 +29,12 @@ export const getLearningProgress = ()=>{
         wordsLearned: [],
         streak : 0,
         lastActiveDate : null,
+        activeDates : [],
     };
+
+    if (!progress.activeDates) {
+        progress.activeDates = [];
+    }
 
     const today = getTodayDate();
     const yesterday = getYesterdayDate();
@@ -53,6 +58,11 @@ export const recordLearningActivity = (wordKey)=>{
     const progress = getLearningProgress();
     const today = getTodayDate();
     const yesterday = getYesterdayDate();
+
+    // add today's date to active dates
+    if (!progress.activeDates.includes(today)){
+        progress.activeDates.push(today);
+    }
 
     const normalizedWordKey = String(wordKey);
 
